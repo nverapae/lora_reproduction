@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+evaluate
+peft
+scikit-learn
+matplotlib
+numpy
+sentencepiece
+accelerate
